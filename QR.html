@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="QR.css">
+    <title>QR_design-calculator1.0</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="qr-container">
+           <div id="QR"></div>
+    </div>
+ 
+    
+    <script type="module">
+        import QR_styling from 'https://cdn.jsdelivr.net/npm/qr-code-styling@1.6.0/+esm';
+
+const QrCode = new QR_styling({
+    width: 250,
+    height: 250,
+    type: "svg",
+    data: "https://69bbcdc3e9d3ba00089eecaf--vers-calculator1.netlify.app/",
+    image:'1773937564183-removebg-preview.png',
+    dotsOptions:{
+    color: "#000",
+    type: "rounded"
+    },
+    cornersSquareOptions: {
+    type: "extra-rounded"
+  },
+   cornersDotOptions: {
+    type: "dot"
+  },
+
+  backgroundOptions: {
+    color: "transparent"
+  }
+},
+)
+QrCode.append(document.getElementById("QR"))
+    </script>
+</body>
+</html>
